@@ -15,8 +15,9 @@
 
 - Anime enthusiast.
 - Telegram Bot Developer.
-- Interested in Python and automation.
-- Always exploring new technologies.
+- Python Developer.
+- Interested in automation and technology.
+- Always exploring new ideas.
 - Quality over Quantity.
 
 ### Currently Working On
@@ -25,21 +26,17 @@
 - Exploring new ideas and projects.
 - Learning and improving my coding skills.
 
-### Interests
-
-`Anime` `Python` `Telegram Bots` `Automation` `Technology`
-
----
-
-### GitHub Statistics
+### Tech Stack & Skills
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ZoroNoir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="95%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZoroNoir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="95%"/>
+<img src="https://skillicons.dev/icons?i=python,mongodb,git,github,linux,vscode" />
 
 </div>
+
+### Interests
+
+`Anime` `Python` `Telegram Bots` `Automation` `Technology`
 
 ---
 
@@ -55,6 +52,6 @@
 
 *Honestly, I know that I'll never get what I want.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%"/>
 
 </div>
