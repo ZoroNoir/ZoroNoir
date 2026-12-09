@@ -10,12 +10,12 @@
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
-## ✦ ABOUT ME ✦
+<img src="assets/about-title.svg" alt="About me"/>
 
 <!-- Optional anime banner: upload assets/banner.gif, then uncomment the next line -->
 <!-- <img src="assets/banner.gif" width="100%" alt="Anime banner"/> -->
 
-Telegram bot developer who enjoys building automation, exploring new technology and experimenting with ideas.
+<img src="assets/about-text.svg" width="100%" alt="Hey, I'm Zoro Noir! But that's not my real name. I don't like coding at all, and besides Telegram, I also have an account on Pornhub."/>
 
 <img src="assets/terminal.svg" alt="Terminal"/>
 
@@ -49,10 +49,12 @@ Telegram bot developer who enjoys building automation, exploring new technology 
 
 <img width="70%" src="https://streak-stats.demolab.com?user=ZoroNoir&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=BB86FC&currStreakLabel=BB86FC" alt="Streak"/>
 
-<br/>
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ZoroNoir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC" width="49%" alt="Stats"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ZoroNoir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC" width="49%" alt="Languages"/>
+<img src="assets/divider.svg" width="80%" alt=""/>
+
+## ✦ CODING VIBES ✦
+
+<img src="assets/equalizer.svg" alt="Equalizer"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
@@ -68,7 +70,7 @@ Telegram bot developer who enjoys building automation, exploring new technology 
 
 <br/><br/>
 
-*"Honestly, I know that I'll never get what I want."*
+<img src="assets/quote.svg" width="80%" alt="Quote"/>
 
 <img src="assets/footer.svg" width="100%" alt=""/>
 
