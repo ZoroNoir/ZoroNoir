@@ -4,10 +4,6 @@
 
 <img src="assets/typing.svg" alt="Typing animation"/>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=ZoroNoir&label=PROFILE+VIEWS&color=7B2CBF&style=for-the-badge" alt="Profile views"/>
-
 <img src="assets/divider.svg" width="80%" alt=""/>
 
 <img src="assets/about-title.svg" alt="About me"/>
@@ -48,7 +44,6 @@
 ## ✦ GITHUB STATS ✦
 
 <img width="70%" src="https://streak-stats.demolab.com?user=ZoroNoir&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=BB86FC&currStreakLabel=BB86FC" alt="Streak"/>
-
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
