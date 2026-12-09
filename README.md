@@ -12,17 +12,18 @@
 
 ## ✦ ABOUT ME ✦
 
+<!-- Optional anime banner: upload assets/banner.gif, then uncomment the next line -->
+<!-- <img src="assets/banner.gif" width="100%" alt="Anime banner"/> -->
+
 Telegram bot developer who enjoys building automation, exploring new technology and experimenting with ideas.
 
-**Anime enthusiast** · **Quality over quantity**
+<img src="assets/terminal.svg" alt="Terminal"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
 ## ✦ WHAT I BUILD ✦
 
-| File Management | Automation & Utility | Anime Search | AI & Group Management | Link Sharing |
-| :---: | :---: | :---: | :---: | :---: |
-| Bots | Bots | Bots | Bots | Bots |
+<img src="assets/bots.svg" width="100%" alt="Bot categories"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
@@ -31,6 +32,10 @@ Telegram bot developer who enjoys building automation, exploring new technology 
 <img src="https://skillicons.dev/icons?i=python,mongodb,git,github&theme=dark" alt="Stack"/>
 
 <br/><br/>
+
+<img src="assets/skills.svg" alt="Skills"/>
+
+<br/>
 
 <img src="https://img.shields.io/badge/Pyrogram-1A1025?style=for-the-badge" alt="Pyrogram"/>
 <img src="https://img.shields.io/badge/Pyrofork-1A1025?style=for-the-badge" alt="Pyrofork"/>
@@ -42,12 +47,12 @@ Telegram bot developer who enjoys building automation, exploring new technology 
 
 ## ✦ GITHUB STATS ✦
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ZoroNoir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC" alt="Stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZoroNoir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC" alt="Top languages"/>
-
-<br/><br/>
-
 <img width="70%" src="https://streak-stats.demolab.com?user=ZoroNoir&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=BB86FC&currStreakLabel=BB86FC" alt="Streak"/>
+
+<br/>
+
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ZoroNoir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC" width="49%" alt="Stats"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ZoroNoir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC" width="49%" alt="Languages"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
@@ -59,15 +64,12 @@ Telegram bot developer who enjoys building automation, exploring new technology 
 
 ## ✦ GET IN TOUCH ✦
 
-<a href="https://t.me/Zoro_Noir"><img src="https://img.shields.io/badge/TELEGRAM-CONTACT%20ME-7B2CBF?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-<a href="https://github.com/ZoroNoir"><img src="https://img.shields.io/badge/GITHUB-FOLLOW%20ME-1A1025?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://t.me/Zoro_Noir"><img src="assets/contact.svg" alt="Telegram"/></a>
 
 <br/><br/>
 
 *"Honestly, I know that I'll never get what I want."*
 
-<br/>
-
-**Made with ♥ by Zoro Noir**
+<img src="assets/footer.svg" width="100%" alt=""/>
 
 </div>
