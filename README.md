@@ -21,9 +21,9 @@
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
-## ✦ WHAT I BUILD ✦
+<img src="assets/things-title.svg" alt="Things I've built"/>
 
-<img src="assets/bots.svg" width="100%" alt="Bot categories"/>
+<img src="assets/bots.svg" width="100%" alt="Telegram ID Bot, Auto Rename Bot, Image Upscaler Bot, Link Downloader Bot, Link Sharing Clone Bot, Save Restricted Content Bot, Lisa AI Model - Group Management Bot"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
