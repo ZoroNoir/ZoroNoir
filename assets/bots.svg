@@ -1,69 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="514" viewBox="0 0 800 514" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="710" viewBox="0 0 820 710">
 <defs>
-<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7b2cbf"/><stop offset=".5" stop-color="#d9b8ff"><animate attributeName="offset" values="0.1;0.9;0.1" dur="5s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#4b0082"/></linearGradient>
-<linearGradient id="acc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b8ff"/><stop offset="1" stop-color="#7b2cbf"/></linearGradient>
-<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#d9b8ff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="e" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7b2cbf"/><stop offset=".5" stop-color="#d9b8ff"><animate attributeName="offset" values="0.1;0.9;0.1" dur="5s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#4b0082"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b8ff"/><stop offset="1" stop-color="#7b2cbf"/></linearGradient>
+<linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#d9b8ff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="k"><rect width="780" height="88" rx="14"/></clipPath>
 </defs>
 <style>
-.nm{font:700 20px 'Segoe UI',Arial,sans-serif;fill:#f3e8ff;letter-spacing:.5px}
-.num{font:700 14px 'Courier New',monospace;fill:#d9b8ff;animation:np 2.5s ease-in-out infinite}
-@keyframes np{50%{fill:#ffffff}}
-@keyframes sw{0%{transform:translateX(0)}60%,100%{transform:translateX(960px)}}
-@keyframes in0{0%,0.00%{opacity:0;transform:translateX(-50px)}4.00%,90%{opacity:1;transform:translateX(0)}96%,100%{opacity:0;transform:translateX(0)}}.c0{opacity:0;animation:in0 14s ease-out infinite}.s0{animation:sw 3.5s linear infinite 0.0s}@keyframes in1{0%,2.86%{opacity:0;transform:translateX(-50px)}6.86%,90%{opacity:1;transform:translateX(0)}96%,100%{opacity:0;transform:translateX(0)}}.c1{opacity:0;animation:in1 14s ease-out infinite}.s1{animation:sw 3.5s linear infinite 0.35s}@keyframes in2{0%,5.71%{opacity:0;transform:translateX(-50px)}9.71%,90%{opacity:1;transform:translateX(0)}96%,100%{opacity:0;transform:translateX(0)}}.c2{opacity:0;animation:in2 14s ease-out infinite}.s2{animation:sw 3.5s linear infinite 0.7s}@keyframes in3{0%,8.57%{opacity:0;transform:translateX(-50px)}12.57%,90%{opacity:1;transform:translateX(0)}96%,100%{opacity:0;transform:translateX(0)}}.c3{opacity:0;animation:in3 14s ease-out infinite}.s3{animation:sw 3.5s linear infinite 1.0499999999999998s}@keyframes in4{0%,11.43%{opacity:0;transform:translateX(-50px)}15.43%,90%{opacity:1;transform:translateX(0)}96%,100%{opacity:0;transform:translateX(0)}}.c4{opacity:0;animation:in4 14s ease-out infinite}.s4{animation:sw 3.5s linear infinite 1.4s}@keyframes in5{0%,14.29%{opacity:0;transform:translateX(-50px)}18.29%,90%{opacity:1;transform:translateX(0)}96%,100%{opacity:0;transform:translateX(0)}}.c5{opacity:0;animation:in5 14s ease-out infinite}.s5{animation:sw 3.5s linear infinite 1.75s}@keyframes in6{0%,17.14%{opacity:0;transform:translateX(-50px)}21.14%,90%{opacity:1;transform:translateX(0)}96%,100%{opacity:0;transform:translateX(0)}}.c6{opacity:0;animation:in6 14s ease-out infinite}.s6{animation:sw 3.5s linear infinite 2.0999999999999996s}</style>
-<g class="c0">
-<rect x="10" y="10" width="780" height="60" rx="14" fill="#120a1f" stroke="url(#edge)" stroke-width="2"/>
-<rect x="10" y="10" width="6" height="60" rx="3" fill="url(#acc)"/>
-<g><circle cx="52" cy="40.0" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 52 40.0" to="360 52 40.0" dur="8s" repeatCount="indefinite"/></circle>
-<text class="num" x="52" y="45.0" text-anchor="middle">01</text></g>
-<text class="nm" x="92" y="37">Telegram ID Bot</text>
-<clipPath id="k0"><rect x="10" y="10" width="780" height="60" rx="14"/></clipPath>
-<rect class="s0" x="-120" y="10" width="90" height="60" fill="url(#shine)" clip-path="url(#k0)"/>
-</g><g class="c1">
-<rect x="10" y="82" width="780" height="60" rx="14" fill="#120a1f" stroke="url(#edge)" stroke-width="2"/>
-<rect x="10" y="82" width="6" height="60" rx="3" fill="url(#acc)"/>
-<g><circle cx="52" cy="112.0" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 52 112.0" to="360 52 112.0" dur="8s" repeatCount="indefinite"/></circle>
-<text class="num" x="52" y="117.0" text-anchor="middle">02</text></g>
-<text class="nm" x="92" y="109">Auto Rename Bot</text>
-<clipPath id="k1"><rect x="10" y="82" width="780" height="60" rx="14"/></clipPath>
-<rect class="s1" x="-120" y="82" width="90" height="60" fill="url(#shine)" clip-path="url(#k1)"/>
-</g><g class="c2">
-<rect x="10" y="154" width="780" height="60" rx="14" fill="#120a1f" stroke="url(#edge)" stroke-width="2"/>
-<rect x="10" y="154" width="6" height="60" rx="3" fill="url(#acc)"/>
-<g><circle cx="52" cy="184.0" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 52 184.0" to="360 52 184.0" dur="8s" repeatCount="indefinite"/></circle>
-<text class="num" x="52" y="189.0" text-anchor="middle">03</text></g>
-<text class="nm" x="92" y="181">Image Upscaler Bot</text>
-<clipPath id="k2"><rect x="10" y="154" width="780" height="60" rx="14"/></clipPath>
-<rect class="s2" x="-120" y="154" width="90" height="60" fill="url(#shine)" clip-path="url(#k2)"/>
-</g><g class="c3">
-<rect x="10" y="226" width="780" height="60" rx="14" fill="#120a1f" stroke="url(#edge)" stroke-width="2"/>
-<rect x="10" y="226" width="6" height="60" rx="3" fill="url(#acc)"/>
-<g><circle cx="52" cy="256.0" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 52 256.0" to="360 52 256.0" dur="8s" repeatCount="indefinite"/></circle>
-<text class="num" x="52" y="261.0" text-anchor="middle">04</text></g>
-<text class="nm" x="92" y="253">Link Downloader Bot</text>
-<clipPath id="k3"><rect x="10" y="226" width="780" height="60" rx="14"/></clipPath>
-<rect class="s3" x="-120" y="226" width="90" height="60" fill="url(#shine)" clip-path="url(#k3)"/>
-</g><g class="c4">
-<rect x="10" y="298" width="780" height="60" rx="14" fill="#120a1f" stroke="url(#edge)" stroke-width="2"/>
-<rect x="10" y="298" width="6" height="60" rx="3" fill="url(#acc)"/>
-<g><circle cx="52" cy="328.0" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 52 328.0" to="360 52 328.0" dur="8s" repeatCount="indefinite"/></circle>
-<text class="num" x="52" y="333.0" text-anchor="middle">05</text></g>
-<text class="nm" x="92" y="325">Link Sharing Clone Bot</text>
-<clipPath id="k4"><rect x="10" y="298" width="780" height="60" rx="14"/></clipPath>
-<rect class="s4" x="-120" y="298" width="90" height="60" fill="url(#shine)" clip-path="url(#k4)"/>
-</g><g class="c5">
-<rect x="10" y="370" width="780" height="60" rx="14" fill="#120a1f" stroke="url(#edge)" stroke-width="2"/>
-<rect x="10" y="370" width="6" height="60" rx="3" fill="url(#acc)"/>
-<g><circle cx="52" cy="400.0" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 52 400.0" to="360 52 400.0" dur="8s" repeatCount="indefinite"/></circle>
-<text class="num" x="52" y="405.0" text-anchor="middle">06</text></g>
-<text class="nm" x="92" y="397">Save Restricted Content Bot</text>
-<clipPath id="k5"><rect x="10" y="370" width="780" height="60" rx="14"/></clipPath>
-<rect class="s5" x="-120" y="370" width="90" height="60" fill="url(#shine)" clip-path="url(#k5)"/>
-</g><g class="c6">
-<rect x="10" y="442" width="780" height="60" rx="14" fill="#120a1f" stroke="url(#edge)" stroke-width="2"/>
-<rect x="10" y="442" width="6" height="60" rx="3" fill="url(#acc)"/>
-<g><circle cx="52" cy="472.0" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 52 472.0" to="360 52 472.0" dur="8s" repeatCount="indefinite"/></circle>
-<text class="num" x="52" y="477.0" text-anchor="middle">07</text></g>
-<text class="nm" x="92" y="469">Lisa AI Model - Group Management Bot</text>
-<clipPath id="k6"><rect x="10" y="442" width="780" height="60" rx="14"/></clipPath>
-<rect class="s6" x="-120" y="442" width="90" height="60" fill="url(#shine)" clip-path="url(#k6)"/>
-</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplOWU1YjI2MC01ZTc4LTRkZmUtODYyNS03NDE2YWFhN2JhZGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEn3A6I/2iv3oFK5ZQwk5x4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkYjFmODg0OS03MmY0LTQzYzktYjYyZS02NTliYmZhZTU2NjNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNobObuXKAvpjYCWFUp6CUjtgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg6pfF3sDxDwdGHjPL//x2mP0PIwFaJfESDwad6c00IQWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFQtN3Mbw1KGx9JunQdcegcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIH1eGa1vdXGHZbN4m83msfSvSFIFM9yhKdWH8b9VS5XuZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR/ZZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmU5ZTViMjYwLTVlNzgtNGRmZS04NjI1LTc0MTZhYWE3YmFkYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY3ZTkzYjhkLTAxMjMtNDA4MC04YzQ1LWU1Mzc1ZTAwMTg4ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDql8XewPEPB0YeM8v//HaY/Q8jAVol8RIPBp3pzTQhBaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg0fsJ5OrrbUH8Ut1Z2+pI2p9Il8wJnYjfDIAddzGtwAOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgglYYVRwWfk+FzkMno1SY0vk/ZoP0McEOomj1oSlMuzrh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFHkYyBfrzPlLdv7CAF+K4q1VEMRWjvRQAWnAYrZnNS4ajIwbH9yQqTXX7fOIlBq/vx9Wl/fQIVj9wZc/YOMQs8=</c2pa:manifest></metadata></svg>
+.m{font:700 20px 'Segoe UI',Arial,sans-serif;fill:#f3e8ff}
+.d{font:400 14px 'Segoe UI',Arial,sans-serif;fill:#c4b5fd}
+.n{font:700 14px 'Courier New',monospace;fill:#d9b8ff}
+.c{opacity:0;animation:i 14s ease-out infinite}
+.s{animation:w 3.5s linear infinite}
+@keyframes i{0%{opacity:0;transform:translateX(-50px)}6%,90%{opacity:1;transform:translateX(0)}96%,100%{opacity:0;transform:translateX(0)}}
+@keyframes w{0%{transform:translateX(0)}60%,100%{transform:translateX(960px)}}
+</style>
+<g transform="translate(10,10)"><g class="c" style="animation-delay:0.0s">
+<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="88" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="49" text-anchor="middle">01</text>
+<text class="m" x="82" y="27">Telegram ID Bot</text><text class="d" x="82" y="50">With this bot, you can easily find your own Telegram ID, as well as the IDs of users,</text><text class="d" x="82" y="70">bots, channels, and groups.</text>
+<rect class="s" style="animation-delay:0.00s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+</g></g>
+<g transform="translate(10,110)"><g class="c" style="animation-delay:0.4s">
+<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="88" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="49" text-anchor="middle">02</text>
+<text class="m" x="82" y="27">Auto Rename Bot</text><text class="d" x="82" y="50">With this bot, you can easily rename files and set custom thumbnails and metadata.</text>
+<rect class="s" style="animation-delay:0.35s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+</g></g>
+<g transform="translate(10,210)"><g class="c" style="animation-delay:0.8s">
+<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="88" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="49" text-anchor="middle">03</text>
+<text class="m" x="82" y="27">Image Upscaler Bot</text><text class="d" x="82" y="50">With this bot, you can easily enhance or reduce image quality using AI models.</text>
+<rect class="s" style="animation-delay:0.70s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+</g></g>
+<g transform="translate(10,310)"><g class="c" style="animation-delay:1.2s">
+<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="88" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="49" text-anchor="middle">04</text>
+<text class="m" x="82" y="27">Link Downloader Bot</text><text class="d" x="82" y="50">With this bot, you can easily download videos from links supported by yt-dlp.</text>
+<rect class="s" style="animation-delay:1.05s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+</g></g>
+<g transform="translate(10,410)"><g class="c" style="animation-delay:1.6s">
+<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="88" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="49" text-anchor="middle">05</text>
+<text class="m" x="82" y="27">Link Sharing Clone Bot</text><text class="d" x="82" y="50">With this bot, you can easily create your own personal Link Sharing Bot Clone.</text>
+<rect class="s" style="animation-delay:1.40s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+</g></g>
+<g transform="translate(10,510)"><g class="c" style="animation-delay:2.0s">
+<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="88" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="49" text-anchor="middle">06</text>
+<text class="m" x="82" y="27">Save Restricted Content Bot</text><text class="d" x="82" y="50">With this bot, you can easily save posts from Telegram channels and groups, even when</text><text class="d" x="82" y="70">Restricted Content is enabled.</text>
+<rect class="s" style="animation-delay:1.75s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+</g></g>
+<g transform="translate(10,610)"><g class="c" style="animation-delay:2.4s">
+<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="88" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="49" text-anchor="middle">07</text>
+<text class="m" x="82" y="27">Lisa AI Model - Group Management Bot</text><text class="d" x="82" y="50">With this bot, you can chat with the Lisa AI model in your preferred language and manage</text><text class="d" x="82" y="70">your Telegram groups by adding Lisa as an admin.</text>
+<rect class="s" style="animation-delay:2.10s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+</g></g>
+</svg>
