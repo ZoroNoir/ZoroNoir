@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="710" viewBox="0 0 820 710">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="592" viewBox="0 0 820 592">
 <defs>
 <linearGradient id="e" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7b2cbf"/><stop offset=".5" stop-color="#d9b8ff"><animate attributeName="offset" values="0.1;0.9;0.1" dur="5s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#4b0082"/></linearGradient>
 <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b8ff"/><stop offset="1" stop-color="#7b2cbf"/></linearGradient>
 <linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#d9b8ff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="k"><rect width="780" height="88" rx="14"/></clipPath>
+<clipPath id="k68"><rect width="780" height="68" rx="14"/></clipPath><clipPath id="k90"><rect width="780" height="90" rx="14"/></clipPath>
 </defs>
 <style>
-.m{font:700 20px 'Segoe UI',Arial,sans-serif;fill:#f3e8ff}
-.d{font:400 14px 'Segoe UI',Arial,sans-serif;fill:#c4b5fd}
+.m{font:700 17px 'Segoe UI',Arial,sans-serif;fill:#f3e8ff}
+.d{font:400 15px 'Segoe UI',Arial,sans-serif;fill:#c4b5fd}
 .n{font:700 14px 'Courier New',monospace;fill:#d9b8ff}
 .c{opacity:0;animation:i 14s ease-out infinite}
 .s{animation:w 3.5s linear infinite}
@@ -15,59 +15,59 @@
 @keyframes w{0%{transform:translateX(0)}60%,100%{transform:translateX(960px)}}
 </style>
 <g transform="translate(10,10)"><g class="c" style="animation-delay:0.0s">
-<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
-<rect width="6" height="88" rx="3" fill="url(#a)"/>
-<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
-<text class="n" x="42" y="49" text-anchor="middle">01</text>
-<text class="m" x="82" y="27">Telegram ID Bot</text><text class="d" x="82" y="50">With this bot, you can easily find your own Telegram ID, as well as the IDs of users,</text><text class="d" x="82" y="70">bots, channels, and groups.</text>
-<rect class="s" style="animation-delay:0.00s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+<rect width="780" height="68" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="68" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="34" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 34" to="360 42 34" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="39" text-anchor="middle">01</text>
+<text x="82" y="31"><tspan class="m">Telegram ID Bot :</tspan><tspan class="d" dx="8">With this bot, you can easily find your own Telegram ID, as</tspan></text><text class="d" x="82" y="53">well as the IDs of users, bots, channels, and groups.</text>
+<rect class="s" style="animation-delay:0.00s" x="-120" width="90" height="68" fill="url(#h)" clip-path="url(#k68)"/>
 </g></g>
-<g transform="translate(10,110)"><g class="c" style="animation-delay:0.4s">
-<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
-<rect width="6" height="88" rx="3" fill="url(#a)"/>
-<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
-<text class="n" x="42" y="49" text-anchor="middle">02</text>
-<text class="m" x="82" y="27">Auto Rename Bot</text><text class="d" x="82" y="50">With this bot, you can easily rename files and set custom thumbnails and metadata.</text>
-<rect class="s" style="animation-delay:0.35s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+<g transform="translate(10,90)"><g class="c" style="animation-delay:0.4s">
+<rect width="780" height="68" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="68" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="34" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 34" to="360 42 34" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="39" text-anchor="middle">02</text>
+<text x="82" y="31"><tspan class="m">Auto Rename Bot :</tspan><tspan class="d" dx="8">With this bot, you can easily rename files and set custom</tspan></text><text class="d" x="82" y="53">thumbnails and metadata.</text>
+<rect class="s" style="animation-delay:0.35s" x="-120" width="90" height="68" fill="url(#h)" clip-path="url(#k68)"/>
 </g></g>
-<g transform="translate(10,210)"><g class="c" style="animation-delay:0.8s">
-<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
-<rect width="6" height="88" rx="3" fill="url(#a)"/>
-<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
-<text class="n" x="42" y="49" text-anchor="middle">03</text>
-<text class="m" x="82" y="27">Image Upscaler Bot</text><text class="d" x="82" y="50">With this bot, you can easily enhance or reduce image quality using AI models.</text>
-<rect class="s" style="animation-delay:0.70s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+<g transform="translate(10,170)"><g class="c" style="animation-delay:0.8s">
+<rect width="780" height="68" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="68" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="34" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 34" to="360 42 34" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="39" text-anchor="middle">03</text>
+<text x="82" y="31"><tspan class="m">Image Upscaler Bot :</tspan><tspan class="d" dx="8">With this bot, you can easily enhance or reduce image</tspan></text><text class="d" x="82" y="53">quality using AI models.</text>
+<rect class="s" style="animation-delay:0.70s" x="-120" width="90" height="68" fill="url(#h)" clip-path="url(#k68)"/>
 </g></g>
-<g transform="translate(10,310)"><g class="c" style="animation-delay:1.2s">
-<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
-<rect width="6" height="88" rx="3" fill="url(#a)"/>
-<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
-<text class="n" x="42" y="49" text-anchor="middle">04</text>
-<text class="m" x="82" y="27">Link Downloader Bot</text><text class="d" x="82" y="50">With this bot, you can easily download videos from links supported by yt-dlp.</text>
-<rect class="s" style="animation-delay:1.05s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+<g transform="translate(10,250)"><g class="c" style="animation-delay:1.2s">
+<rect width="780" height="68" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="68" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="34" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 34" to="360 42 34" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="39" text-anchor="middle">04</text>
+<text x="82" y="31"><tspan class="m">Link Downloader Bot :</tspan><tspan class="d" dx="8">With this bot, you can easily download videos from links</tspan></text><text class="d" x="82" y="53">supported by yt-dlp.</text>
+<rect class="s" style="animation-delay:1.05s" x="-120" width="90" height="68" fill="url(#h)" clip-path="url(#k68)"/>
 </g></g>
-<g transform="translate(10,410)"><g class="c" style="animation-delay:1.6s">
-<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
-<rect width="6" height="88" rx="3" fill="url(#a)"/>
-<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
-<text class="n" x="42" y="49" text-anchor="middle">05</text>
-<text class="m" x="82" y="27">Link Sharing Clone Bot</text><text class="d" x="82" y="50">With this bot, you can easily create your own personal Link Sharing Bot Clone.</text>
-<rect class="s" style="animation-delay:1.40s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+<g transform="translate(10,330)"><g class="c" style="animation-delay:1.6s">
+<rect width="780" height="68" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="68" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="34" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 34" to="360 42 34" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="39" text-anchor="middle">05</text>
+<text x="82" y="31"><tspan class="m">Link Sharing Clone Bot :</tspan><tspan class="d" dx="8">With this bot, you can easily create your own personal</tspan></text><text class="d" x="82" y="53">Link Sharing Bot Clone.</text>
+<rect class="s" style="animation-delay:1.40s" x="-120" width="90" height="68" fill="url(#h)" clip-path="url(#k68)"/>
 </g></g>
-<g transform="translate(10,510)"><g class="c" style="animation-delay:2.0s">
-<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
-<rect width="6" height="88" rx="3" fill="url(#a)"/>
-<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
-<text class="n" x="42" y="49" text-anchor="middle">06</text>
-<text class="m" x="82" y="27">Save Restricted Content Bot</text><text class="d" x="82" y="50">With this bot, you can easily save posts from Telegram channels and groups, even when</text><text class="d" x="82" y="70">Restricted Content is enabled.</text>
-<rect class="s" style="animation-delay:1.75s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+<g transform="translate(10,410)"><g class="c" style="animation-delay:2.0s">
+<rect width="780" height="68" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="68" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="34" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 34" to="360 42 34" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="39" text-anchor="middle">06</text>
+<text x="82" y="31"><tspan class="m">Save Restricted Content Bot :</tspan><tspan class="d" dx="8">With this bot, you can easily save posts from</tspan></text><text class="d" x="82" y="53">Telegram channels and groups, even when Restricted Content is enabled.</text>
+<rect class="s" style="animation-delay:1.75s" x="-120" width="90" height="68" fill="url(#h)" clip-path="url(#k68)"/>
 </g></g>
-<g transform="translate(10,610)"><g class="c" style="animation-delay:2.4s">
-<rect width="780" height="88" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
-<rect width="6" height="88" rx="3" fill="url(#a)"/>
-<circle cx="42" cy="44" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 44" to="360 42 44" dur="8s" repeatCount="indefinite"/></circle>
-<text class="n" x="42" y="49" text-anchor="middle">07</text>
-<text class="m" x="82" y="27">Lisa AI Model - Group Management Bot</text><text class="d" x="82" y="50">With this bot, you can chat with the Lisa AI model in your preferred language and manage</text><text class="d" x="82" y="70">your Telegram groups by adding Lisa as an admin.</text>
-<rect class="s" style="animation-delay:2.10s" x="-120" width="90" height="88" fill="url(#h)" clip-path="url(#k)"/>
+<g transform="translate(10,490)"><g class="c" style="animation-delay:2.4s">
+<rect width="780" height="90" rx="14" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
+<rect width="6" height="90" rx="3" fill="url(#a)"/>
+<circle cx="42" cy="45" r="19" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-dasharray="6 5"><animateTransform attributeName="transform" type="rotate" from="0 42 45" to="360 42 45" dur="8s" repeatCount="indefinite"/></circle>
+<text class="n" x="42" y="50" text-anchor="middle">07</text>
+<text x="82" y="31"><tspan class="m">Lisa AI Model - Group Management Bot :</tspan><tspan class="d" dx="8">With this bot, you can chat with the</tspan></text><text class="d" x="82" y="53">Lisa AI model in your preferred language and manage your Telegram groups by adding</text><text class="d" x="82" y="75">Lisa as an admin.</text>
+<rect class="s" style="animation-delay:2.10s" x="-120" width="90" height="90" fill="url(#h)" clip-path="url(#k90)"/>
 </g></g>
 </svg>
