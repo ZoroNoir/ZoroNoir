@@ -1,29 +1,78 @@
 
-<!-- HEADER -->
+<!-- ========================================= -->
+<!--              ANIMATED HEADER              -->
+<!-- ========================================= -->
+
 <div align="center">
 
-<img src="YOUR_ANIME_BANNER_URL" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:19002e,70:4b0082,100:000000&height=220&section=header&text=ZORO%20NOIR&fontSize=65&fontColor=ffffff&fontAlignY=38&animation=fadeIn&fontAlign=50" />
 
-# 𝗭𝗢𝗥𝗢 𝗡𝗢𝗜𝗥
+<!-- TYPING ANIMATION -->
 
-### `Telegram Bot Developer`
+<a href="https://github.com/ZoroNoir">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=B56BFF&center=true&vCenter=true&width=650&lines=Telegram+Bot+Developer;Anime+%7C+Code+%7C+Creativity;Welcome+to+my+GitHub+Profile;Quality+over+Quantity" />
+</a>
 
-*Anime • Code • Creativity*
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:301050,100:000000&height=2&section=header" width="100%" />
+<img src="https://komarev.com/ghpvc/?username=ZoroNoir&label=PROFILE+VIEWS&color=7B2CBF&style=for-the-badge" />
 
 </div>
 
-<!-- ABOUT ME -->
-## About Me
+---
 
-- I'm **Zoro Noir**.
-- A Telegram Bot Developer.
-- Interested in Telegram automation and bot development.
-- I believe in **Quality over Quantity**.
+<!-- ========================================= -->
+<!--                  ABOUT ME                 -->
+<!-- ========================================= -->
 
-<!-- BOT DEVELOPMENT -->
-## Telegram Bot Development
+<div align="center">
+
+## ✦ ABOUT ME ✦
+
+<img align="right" width="180" src="YOUR_ANIME_GIF_URL" />
+
+**Hey, I'm Zoro Noir!**
+
+I'm a Telegram Bot Developer who enjoys building bots, exploring technology and experimenting with different ideas.
+
+- Telegram Bot Developer
+- Interested in Automation & Technology
+- Anime Enthusiast
+- Quality over Quantity
+
+<br clear="both"/>
+
+</div>
+
+---
+
+<!-- ========================================= -->
+<!--              ANIME DECORATION             -->
+<!-- ========================================= -->
+
+<div align="center">
+
+<img width="100%" src="YOUR_ANIME_BANNER_URL" />
+
+<br/><br/>
+
+<img src="YOUR_ANIME_GIF_URL" width="150"/>
+<img src="YOUR_ANIME_GIF_URL" width="150"/>
+<img src="YOUR_ANIME_GIF_URL" width="150"/>
+
+</div>
+
+---
+
+<!-- ========================================= -->
+<!--             BOT DEVELOPMENT               -->
+<!-- ========================================= -->
+
+<div align="center">
+
+## ✦ BOT DEVELOPMENT ✦
+
+</div>
 
 - File Management Bots
 - Automation & Utility Bots
@@ -31,68 +80,124 @@
 - AI & Group Management Bots
 - Link Sharing Bots
 
-<!-- TECH STACK -->
-## Tech Stack & Tools
+---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mongodb,git,github&theme=dark" />
-</p>
+<!-- ========================================= -->
+<!--              TECH STACK                   -->
+<!-- ========================================= -->
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Pyrogram-2C2C2C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Pyrofork-2C2C2C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Aiogram-2C2C2C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Wzgram-2C2C2C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PyroMulti-2C2C2C?style=for-the-badge" />
-</p>
-
-<!-- HOSTING PLATFORMS -->
-## Hosting Platforms
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-0B0D0E?style=for-the-badge&logo=render&logoColor=white" />
-  <img src="https://img.shields.io/badge/Koyeb-0B0D0E?style=for-the-badge&logo=koyeb&logoColor=white" />
-</p>
-
-<!-- GITHUB STATS -->
-## GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ZoroNoir&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZoroNoir&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<!-- STREAK STATS -->
-## Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ZoroNoir&theme=tokyonight&hide_border=true" width="70%" />
-</p>
-
-<!-- CONTRIBUTION GRAPH -->
-## Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZoroNoir&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
-
-<!-- CONNECT -->
-## Connect With Me
-
-<p align="center">
-  <a href="https://t.me/Zoro_Noir">
-    <img src="https://img.shields.io/badge/Telegram-Contact%20Me-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-</p>
-
-<!-- QUOTE -->
 <div align="center">
 
-### Personal Quote
+## ✦ TECH STACK & TOOLS ✦
+
+<img src="https://skillicons.dev/icons?i=python,mongodb,git,github&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Pyrogram-1A1025?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pyrofork-1A1025?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Aiogram-1A1025?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Wzgram-1A1025?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PyroMulti-1A1025?style=for-the-badge"/>
+
+</div>
+
+---
+
+<!-- ========================================= -->
+<!--               GITHUB TROPHY               -->
+<!-- ========================================= -->
+
+<div align="center">
+
+## ✦ GITHUB TROPHIES ✦
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=ZoroNoir&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4" />
+
+</div>
+
+---
+
+<!-- ========================================= -->
+<!--                GITHUB STATS               -->
+<!-- ========================================= -->
+
+<div align="center">
+
+## ✦ GITHUB STATISTICS ✦
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ZoroNoir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC&text_color=FFFFFF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZoroNoir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&text_color=FFFFFF" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ZoroNoir&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=BB86FC&currStreakLabel=BB86FC" />
+
+</div>
+
+---
+
+<!-- ========================================= -->
+<!--            CONTRIBUTION GRAPH             -->
+<!-- ========================================= -->
+
+<div align="center">
+
+## ✦ CONTRIBUTION GRAPH ✦
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ZoroNoir&bg_color=0d1117&color=bb86fc&line=8a2be2&point=ffffff&area=true&hide_border=true" />
+
+</div>
+
+---
+
+<!-- ========================================= -->
+<!--                 CONNECT                   -->
+<!-- ========================================= -->
+
+<div align="center">
+
+## ✦ GET IN TOUCH ✦
+
+<a href="https://t.me/Zoro_Noir">
+  <img src="https://img.shields.io/badge/TELEGRAM-CONTACT%20ME-7B2CBF?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/ZoroNoir">
+  <img src="https://img.shields.io/badge/GITHUB-FOLLOW%20ME-1A1025?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<!-- ========================================= -->
+<!--                 QUOTE                     -->
+<!-- ========================================= -->
+
+<div align="center">
+
+## ✦ PERSONAL QUOTE ✦
 
 *"Honestly, I know that I'll never get what I want."*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:301050,100:0d0d0d&height=2&section=footer" width="100%" />
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+
+</div>
+
+<!-- ========================================= -->
+<!--              ANIMATED FOOTER              -->
+<!-- ========================================= -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:19002e,70:4b0082,100:000000&height=120&section=footer&animation=fadeIn" />
+
+**Made with ♥ by Zoro Noir**
 
 </div>
