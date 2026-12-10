@@ -1,18 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="50" viewBox="0 0 700 50">
-  <style>
-    text { font: 600 22px 'Courier New', monospace; fill: #b56bff; text-anchor: middle; opacity: 0; }
-    .l1 { animation: show 9s infinite 0s; }
-    .l2 { animation: show 9s infinite 3s; }
-    .l3 { animation: show 9s infinite 6s; }
-    @keyframes show {
-      0%   { opacity: 0; transform: translateY(8px); }
-      6%   { opacity: 1; transform: translateY(0); }
-      30%  { opacity: 1; transform: translateY(0); }
-      36%  { opacity: 0; transform: translateY(-8px); }
-      100% { opacity: 0; }
-    }
-  </style>
-  <text class="l1" x="350" y="32">Welcome to the ARENA Community!</text>
-  <text class="l2" x="350" y="32">Bot Arena Official</text>
-  <text class="l3" x="350" y="32">Anime Arena Official</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="50" viewBox="0 0 900 50">
+<defs><clipPath id="c"><rect class="k" x="60" y="0" width="0" height="50"/></clipPath></defs>
+<style>
+.w{font:600 20px 'Courier New',monospace;fill:#b56bff}
+.k{animation:t 10s steps(65) infinite}
+@keyframes t{0%{width:0}40%,90%{width:780px}100%{width:0}}
+</style>
+<text class="w" x="60" y="32" textLength="780" lengthAdjust="spacingAndGlyphs" clip-path="url(#c)">Welcome to Bot Arena Official, the official bot community of ARENA!</text>
 </svg>
