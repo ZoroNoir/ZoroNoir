@@ -40,11 +40,11 @@
 
 <img src="assets/stats-title.svg" alt="By the numbers"/>
 
-<img src="assets/counters.svg" width="100%" alt="7 bots built, 6 tools used, 4 platforms, 1 database"/>
+<img src="assets/counters.svg" width="100%" alt="7 bots built, 11 tools used, 4 platforms, 1 database"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
-## ✦ CODING VIBES ✦
+<img src="assets/coding-title.svg" alt="Coding vibes"/>
 
 <img src="assets/equalizer.svg" alt="Equalizer"/>
 
