@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Zoro Noir"/>
 
-<img src="assets/typing.svg" width="100%" alt="Welcome to Bot Arena Official, the official bot community of ARENA!"/>
+<img src="assets/typing.svg" width="100%" alt="Welcome to the ARENA Community! Bot Arena Official. Anime Arena Official."/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
@@ -34,7 +34,7 @@
 
 <img src="assets/tools.svg" width="100%" alt="Pyrogram, Pyrofork, Wzgram, Aiogram, PyroMulti, yt-dlp"/>
 
-<img src="assets/skill-rings.svg" width="100%" alt="Skill levels"/>
+<img src="assets/skill-bars.svg" width="100%" alt="Skill levels"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
