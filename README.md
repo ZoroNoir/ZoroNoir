@@ -2,14 +2,11 @@
 
 <img src="assets/header.svg" width="100%" alt="Zoro Noir"/>
 
-<img src="assets/typing.svg" alt="Typing animation"/>
+<img src="assets/typing.svg" width="100%" alt="Welcome to Bot Arena Official, the official bot community of ARENA!"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
 <img src="assets/about-title.svg" alt="About me"/>
-
-<!-- Optional anime banner: upload assets/banner.gif, then uncomment the next line -->
-<!-- <img src="assets/banner.gif" width="100%" alt="Anime banner"/> -->
 
 <img src="assets/about-text.svg" width="100%" alt="Hey, I'm Zoro Noir! But that's not my real name. I don't like coding at all, and besides Telegram, I also have an account on Pornhub."/>
 
@@ -23,21 +20,13 @@
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
-## ✦ TECH STACK ✦
+<img src="assets/tools-title.svg" alt="Tools and technologies"/>
 
-<img src="https://skillicons.dev/icons?i=python,mongodb,git,github&theme=dark" alt="Stack"/>
+<img src="https://skillicons.dev/icons?i=python,mongodb,github&theme=dark" alt="Python, MongoDB, GitHub"/>
 
 <br/><br/>
 
-<img src="assets/skills.svg" alt="Skills"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Pyrogram-1A1025?style=for-the-badge" alt="Pyrogram"/>
-<img src="https://img.shields.io/badge/Pyrofork-1A1025?style=for-the-badge" alt="Pyrofork"/>
-<img src="https://img.shields.io/badge/Aiogram-1A1025?style=for-the-badge" alt="Aiogram"/>
-<img src="https://img.shields.io/badge/Wzgram-1A1025?style=for-the-badge" alt="Wzgram"/>
-<img src="https://img.shields.io/badge/PyroMulti-1A1025?style=for-the-badge" alt="PyroMulti"/>
+<img src="assets/tools.svg" width="100%" alt="Pyrogram, Pyrofork, Wzgram, Aiogram, PyroMulti"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
