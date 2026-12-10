@@ -4,11 +4,15 @@
 <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4b0082"/><stop offset=".5" stop-color="#9333ea"/><stop offset="1" stop-color="#4b0082"/></linearGradient>
 <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9333ea" stop-opacity="0"/><stop offset=".5" stop-color="#e9d5ff"/><stop offset="1" stop-color="#9333ea" stop-opacity="0"/></linearGradient>
 <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#e9d5ff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="ti" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="0"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#c084fc"/><stop offset="1" stop-color="#fff"/><animate attributeName="x1" values="150;700" dur="4s" repeatCount="indefinite"/><animate attributeName="x2" values="650;1200" dur="4s" repeatCount="indefinite"/></linearGradient>
+<filter id="gl" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
 <clipPath id="cp"><rect width="1200" height="150"/></clipPath>
 </defs>
 <style>
+.ft{font:700 36px 'Segoe UI',Arial,sans-serif;letter-spacing:5px;fill:url(#ti);text-anchor:middle;opacity:0;animation:fin 1.6s ease-out forwards}
 .st{fill:#fff;animation:tw 3s ease-in-out infinite}
+@keyframes fin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @keyframes tw{0%,100%{opacity:.1}50%{opacity:1}}
 </style>
 <g clip-path="url(#cp)">
@@ -21,5 +25,8 @@
 <path fill="#c084fc" fill-opacity=".2"><animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0,0 L1200,0 L1200,30 C800,70 400,5 0,35Z;M0,0 L1200,0 L1200,40 C800,5 400,70 0,25Z;M0,0 L1200,0 L1200,30 C800,70 400,5 0,35Z"/></path>
 <rect y="0" width="1200" height="3" fill="url(#ln)"/><rect y="147" width="1200" height="3" fill="url(#ln)"/>
 <rect y="0" width="260" height="150" fill="url(#sw)" transform="skewX(-20)"><animate attributeName="x" values="-400;1400" dur="6s" repeatCount="indefinite"/></rect>
+<g filter="url(#gl)"><text class="ft" x="600" y="88">Thanks for visiting my profile</text></g>
+<g transform="translate(130,78)"><path d="M0,-11 L3,-3 L11,0 L3,3 L0,11 L-3,3 L-11,0 L-3,-3Z" fill="#f0abfc"><animateTransform attributeName="transform" type="scale" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/></path></g>
+<g transform="translate(1070,78)"><path d="M0,-11 L3,-3 L11,0 L3,3 L0,11 L-3,3 L-11,0 L-3,-3Z" fill="#60a5fa"><animateTransform attributeName="transform" type="scale" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/></path></g>
 </g>
 </svg>
