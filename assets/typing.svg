@@ -1,9 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="50" viewBox="0 0 900 50">
-<defs><clipPath id="c"><rect class="k" x="60" y="0" width="0" height="50"/></clipPath></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110">
+<defs>
+<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="-500" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#c084fc"/><stop offset=".35" stop-color="#f0abfc"/><stop offset=".7" stop-color="#60a5fa"/><stop offset="1" stop-color="#c084fc"/><animate attributeName="x1" values="-500;900" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1400" dur="5s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="u" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9333ea" stop-opacity="0"/><stop offset=".5" stop-color="#f0abfc"/><stop offset="1" stop-color="#9333ea" stop-opacity="0"/></linearGradient>
+<filter id="b1" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="0"><animate attributeName="stdDeviation" values="12;0;0;12" keyTimes="0;.1;.88;1" dur="10s" repeatCount="indefinite"/></feGaussianBlur></filter>
+<filter id="b2" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="0"><animate attributeName="stdDeviation" values="12;0;0;12" keyTimes="0;.1;.88;1" dur="10s" begin="0.6s" repeatCount="indefinite"/></feGaussianBlur></filter>
+</defs>
 <style>
-.w{font:600 20px 'Courier New',monospace;fill:#b56bff}
-.k{animation:t 10s steps(65) infinite}
-@keyframes t{0%{width:0}40%,90%{width:780px}100%{width:0}}
+.a{font:800 32px 'Segoe UI',Arial,sans-serif;fill:url(#g);text-anchor:middle;opacity:0;animation:s 10s ease-out infinite}
+.b{font:500 20px 'Segoe UI',Arial,sans-serif;fill:#e9d5ff;text-anchor:middle;opacity:0;animation:s 10s ease-out infinite .6s}
+@keyframes s{0%{opacity:0;letter-spacing:14px}10%,88%{opacity:1;letter-spacing:2px}96%,100%{opacity:0;letter-spacing:2px}}
 </style>
-<text class="w" x="60" y="32" textLength="780" lengthAdjust="spacingAndGlyphs" clip-path="url(#c)">Welcome to Bot Arena Official, the official bot community of ARENA!</text>
+<g transform="translate(70,50)"><path d="M0,-12 L3,-3 L12,0 L3,3 L0,12 L-3,3 L-12,0 L-3,-3Z" fill="#f0abfc"><animateTransform attributeName="transform" type="scale" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/></path></g>
+<g transform="translate(830,50)"><path d="M0,-12 L3,-3 L12,0 L3,3 L0,12 L-3,3 L-12,0 L-3,-3Z" fill="#60a5fa"><animateTransform attributeName="transform" type="scale" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/></path></g>
+<g filter="url(#b1)"><text class="a" x="450" y="46">Welcome to Bot Arena Official,</text></g>
+<g filter="url(#b2)"><text class="b" x="450" y="78">the official bot community of ARENA!</text></g>
+<rect x="450" y="92" width="0" height="2" rx="1" fill="url(#u)"><animate attributeName="width" values="0;420;420;0" keyTimes="0;.2;.88;1" dur="10s" repeatCount="indefinite"/><animate attributeName="x" values="450;240;240;450" keyTimes="0;.2;.88;1" dur="10s" repeatCount="indefinite"/></rect>
 </svg>
