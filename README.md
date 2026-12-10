@@ -16,21 +16,19 @@
 
 <a href="https://t.me/Zoro_Noir"><img src="assets/things-title.svg" alt="Things I've built"/></a>
 
-<img src="assets/bots.svg" width="100%" alt="Telegram ID Bot, Auto Rename Bot, Image Upscaler Bot, Link Downloader Bot, Link Sharing Clone Bot, Save Restricted Content Bot, Lisa AI Model - Group Management Bot"/>
+<a href="https://t.me/ArenaTelegramIDBot"><img src="assets/bot-1.svg" width="100%" alt="Telegram ID Bot"/></a>
+<a href="https://t.me/ArenaAutoRenameBot"><img src="assets/bot-2.svg" width="100%" alt="Auto Rename Bot"/></a>
+<a href="https://t.me/ArenaImageUpscalerBot"><img src="assets/bot-3.svg" width="100%" alt="Image Upscaler Bot"/></a>
+<a href="https://t.me/ArenaLinkDownloaderBot"><img src="assets/bot-4.svg" width="100%" alt="Link Downloader Bot"/></a>
+<a href="https://t.me/ArenaLinkSharingCloneBot"><img src="assets/bot-5.svg" width="100%" alt="Link Sharing Clone Bot"/></a>
+<a href="https://t.me/ArenaSaveRestrictedContentBot"><img src="assets/bot-6.svg" width="100%" alt="Save Restricted Content Bot"/></a>
+<a href="https://t.me/MissLisaBot"><img src="assets/bot-7.svg" width="100%" alt="Lisa AI Model - Group Management Bot"/></a>
 
 <a href="https://t.me/Zoro_Noir"><img src="assets/divider.svg" width="80%" alt=""/></a>
 
 <a href="https://t.me/Zoro_Noir"><img src="assets/tools-title.svg" alt="Tools and technologies"/></a>
 
-<a href="https://t.me/Zoro_Noir">
-<img src="https://cdn.simpleicons.org/github/white?viewbox=auto" height="42" alt="GitHub"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/python/4B8BBE?viewbox=auto" height="42" alt="Python"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/mongodb/47A248?viewbox=auto" height="42" alt="MongoDB"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/render/46E3B7?viewbox=auto" height="42" alt="Render"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/railway/white?viewbox=auto" height="42" alt="Railway"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/koyeb/white?viewbox=auto" height="42" alt="Koyeb"/>&nbsp;&nbsp;
-<img src="assets/vps.svg" height="42" alt="VPS"/>
-</a>
+<a href="https://t.me/Zoro_Noir"><img src="https://cdn.simpleicons.org/github/white?viewbox=auto" height="42" alt="GitHub"/></a>&nbsp;&nbsp;<a href="https://t.me/Zoro_Noir"><img src="https://cdn.simpleicons.org/python/4B8BBE?viewbox=auto" height="42" alt="Python"/></a>&nbsp;&nbsp;<a href="https://t.me/Zoro_Noir"><img src="https://cdn.simpleicons.org/mongodb/47A248?viewbox=auto" height="42" alt="MongoDB"/></a>&nbsp;&nbsp;<a href="https://t.me/Zoro_Noir"><img src="https://cdn.simpleicons.org/render/46E3B7?viewbox=auto" height="42" alt="Render"/></a>&nbsp;&nbsp;<a href="https://t.me/Zoro_Noir"><img src="https://cdn.simpleicons.org/railway/white?viewbox=auto" height="42" alt="Railway"/></a>&nbsp;&nbsp;<a href="https://t.me/Zoro_Noir"><img src="https://cdn.simpleicons.org/koyeb/white?viewbox=auto" height="42" alt="Koyeb"/></a>&nbsp;&nbsp;<a href="https://t.me/Zoro_Noir"><img src="assets/vps.svg" height="42" alt="VPS"/></a>
 
 <a href="https://t.me/Zoro_Noir"><img src="assets/tools.svg" width="100%" alt="Pyrogram, Pyrofork, Wzgram, Aiogram, PyroMulti, yt-dlp"/></a>
 
