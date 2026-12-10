@@ -13,7 +13,7 @@
 .s{animation:w 3.5s linear infinite}
 @keyframes i{0%{opacity:0;transform:scale(.85)}6%,92%{opacity:1;transform:scale(1)}98%,100%{opacity:0;transform:scale(1)}}
 @keyframes w{0%{transform:translateX(0)}60%,100%{transform:translateX(320px)}}
-@keyframes r0{0%{transform:translateY(0)}20%,90%{transform:translateY(-448px)}97%,100%{transform:translateY(0)}}.r0{animation:r0 10s steps(7) infinite 0.0s}@keyframes r1{0%{transform:translateY(0)}20%,90%{transform:translateY(-384px)}97%,100%{transform:translateY(0)}}.r1{animation:r1 10s steps(6) infinite 0.3s}@keyframes r2{0%{transform:translateY(0)}20%,90%{transform:translateY(-256px)}97%,100%{transform:translateY(0)}}.r2{animation:r2 10s steps(4) infinite 0.6s}@keyframes r3{0%{transform:translateY(0)}20%,90%{transform:translateY(-64px)}97%,100%{transform:translateY(0)}}.r3{animation:r3 10s steps(1) infinite 0.9s}
+@keyframes r0{0%{transform:translateY(0)}20%,90%{transform:translateY(-448px)}97%,100%{transform:translateY(0)}}.r0{animation:r0 10s steps(7) infinite 0.0s}@keyframes r1{0%{transform:translateY(0)}20%,90%{transform:translateY(-704px)}97%,100%{transform:translateY(0)}}.r1{animation:r1 10s steps(11) infinite 0.3s}@keyframes r2{0%{transform:translateY(0)}20%,90%{transform:translateY(-256px)}97%,100%{transform:translateY(0)}}.r2{animation:r2 10s steps(4) infinite 0.6s}@keyframes r3{0%{transform:translateY(0)}20%,90%{transform:translateY(-64px)}97%,100%{transform:translateY(0)}}.r3{animation:r3 10s steps(1) infinite 0.9s}
 </style>
 <g transform="translate(10,10)"><g class="c" style="animation-delay:0.0s">
 <rect width="190" height="140" rx="18" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
@@ -23,7 +23,7 @@
 </g></g>
 <g transform="translate(220,10)"><g class="c" style="animation-delay:0.3s">
 <rect width="190" height="140" rx="18" fill="#120a1f" stroke="url(#e)" stroke-width="2"/>
-<g clip-path="url(#w)"><g class="r1"><text class="d" x="95" y="58" text-anchor="middle">0</text><text class="d" x="95" y="122" text-anchor="middle">1</text><text class="d" x="95" y="186" text-anchor="middle">2</text><text class="d" x="95" y="250" text-anchor="middle">3</text><text class="d" x="95" y="314" text-anchor="middle">4</text><text class="d" x="95" y="378" text-anchor="middle">5</text><text class="d" x="95" y="442" text-anchor="middle">6</text></g></g>
+<g clip-path="url(#w)"><g class="r1"><text class="d" x="95" y="58" text-anchor="middle">0</text><text class="d" x="95" y="122" text-anchor="middle">1</text><text class="d" x="95" y="186" text-anchor="middle">2</text><text class="d" x="95" y="250" text-anchor="middle">3</text><text class="d" x="95" y="314" text-anchor="middle">4</text><text class="d" x="95" y="378" text-anchor="middle">5</text><text class="d" x="95" y="442" text-anchor="middle">6</text><text class="d" x="95" y="506" text-anchor="middle">7</text><text class="d" x="95" y="570" text-anchor="middle">8</text><text class="d" x="95" y="634" text-anchor="middle">9</text><text class="d" x="95" y="698" text-anchor="middle">10</text><text class="d" x="95" y="762" text-anchor="middle">11</text></g></g>
 <text class="l" x="95" y="118" text-anchor="middle">TOOLS USED</text>
 <rect class="s" style="animation-delay:0.5s" x="-100" width="60" height="140" fill="url(#h)" clip-path="url(#k)"/>
 </g></g>
