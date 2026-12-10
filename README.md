@@ -58,9 +58,9 @@
 
 <img src="assets/connect-title.svg" alt="Connect with me"/>
 
-<a href="https://t.me/Zoro_Noir"><img src="assets/btn-contact.svg?v=2" width="32%" alt="Contact me on Telegram"/></a>
-<a href="https://t.me/Bot_Arena_Official"><img src="assets/btn-channel.svg?v=2" width="32%" alt="Bot Arena Official update channel"/></a>
-<a href="https://t.me/+CTenCa-pOFo3NzBl"><img src="assets/btn-group.svg?v=2" width="32%" alt="Support group for bot issues"/></a>
+<a href="https://t.me/Zoro_Noir"><img src="assets/btn-contact.svg?v=5" width="32%" alt="Main Developer"/></a>
+<a href="https://t.me/Bot_Arena_Official"><img src="assets/btn-channel.svg?v=5" width="32%" alt="Bot Arena Official"/></a>
+<a href="https://t.me/+CTenCa-pOFo3NzBl"><img src="assets/btn-group.svg?v=5" width="32%" alt="Support Group"/></a>
 
 <br/><br/>
 
