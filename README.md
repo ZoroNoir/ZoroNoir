@@ -62,10 +62,6 @@
 <a href="https://t.me/Bot_Arena_Official"><img src="assets/btn-channel.svg?v=5" width="32%" alt="Bot Arena Official"/></a>
 <a href="https://t.me/+CTenCa-pOFo3NzBl"><img src="assets/btn-group.svg?v=5" width="32%" alt="Support Group"/></a>
 
-<br/><br/>
-
-<img src="assets/quote.svg" width="80%" alt="Quote"/>
-
-<img src="assets/footer.svg" width="100%" alt=""/>
+<img src="assets/footer.svg?v=2" width="100%" alt=""/>
 
 </div>
