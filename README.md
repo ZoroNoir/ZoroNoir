@@ -22,11 +22,19 @@
 
 <img src="assets/tools-title.svg" alt="Tools and technologies"/>
 
-<img src="https://skillicons.dev/icons?i=python,mongodb,github&theme=dark" alt="Python, MongoDB, GitHub"/>
+<img src="https://cdn.simpleicons.org/github/white?viewbox=auto" height="42" alt="GitHub"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/python/4B8BBE?viewbox=auto" height="42" alt="Python"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/mongodb/47A248?viewbox=auto" height="42" alt="MongoDB"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/render/46E3B7?viewbox=auto" height="42" alt="Render"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/railway/white?viewbox=auto" height="42" alt="Railway"/>&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/koyeb/white?viewbox=auto" height="42" alt="Koyeb"/>&nbsp;&nbsp;
+<img src="assets/vps.svg" height="42" alt="VPS"/>
 
 <br/><br/>
 
-<img src="assets/tools.svg" width="100%" alt="Pyrogram, Pyrofork, Wzgram, Aiogram, PyroMulti"/>
+<img src="assets/tools.svg" width="100%" alt="Pyrogram, Pyrofork, Wzgram, Aiogram, PyroMulti, yt-dlp"/>
+
+<img src="assets/skill-rings.svg" width="100%" alt="Skill levels"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
