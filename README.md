@@ -38,9 +38,9 @@
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
-## ✦ GITHUB STATS ✦
+<img src="assets/stats-title.svg" alt="By the numbers"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=ZoroNoir&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=BB86FC&currStreakLabel=BB86FC" alt="Streak"/>
+<img src="assets/counters.svg" width="100%" alt="7 bots built, 6 tools used, 4 platforms, 1 database"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
