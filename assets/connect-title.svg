@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="70" viewBox="0 0 700 70">
+<defs><linearGradient id="u" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7b2cbf" stop-opacity="0"/><stop offset=".5" stop-color="#d9b8ff"/><stop offset="1" stop-color="#7b2cbf" stop-opacity="0"/></linearGradient></defs>
+<style>
+.t{font:700 30px 'Segoe UI',Arial,sans-serif;letter-spacing:8px;fill:#fff;text-anchor:middle;animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{0%,100%{fill:#ffffff;opacity:.85}50%{fill:#d9b8ff;opacity:1}}
+</style>
+<text class="t" x="350" y="42">CONNECT WITH ME</text>
+<rect x="150" y="54" width="400" height="3" rx="1.5" fill="url(#u)"><animate attributeName="width" values="0;400;400;0" keyTimes="0;.4;.8;1" dur="4s" repeatCount="indefinite"/><animate attributeName="x" values="350;150;150;350" keyTimes="0;.4;.8;1" dur="4s" repeatCount="indefinite"/></rect>
+</svg>
