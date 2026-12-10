@@ -50,7 +50,7 @@
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
-## ✦ CONTRIBUTION SNAKE ✦
+<img src="assets/snake-title.svg" alt="Contribution snake"/>
 
 <img src="https://raw.githubusercontent.com/ZoroNoir/ZoroNoir/output/github-snake-dark.svg" width="100%" alt="Contribution snake"/>
 
