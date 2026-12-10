@@ -1,27 +1,28 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Zoro Noir"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/header.svg" width="100%" alt="Zoro Noir"/></a>
 
-<img src="assets/typing.svg" width="100%" alt="Welcome to the ARENA Community! Bot Arena Official. Anime Arena Official."/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/typing.svg" width="100%" alt="Welcome to the ARENA Community! Bot Arena Official. Anime Arena Official."/></a>
 
-<img src="assets/divider.svg" width="80%" alt=""/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/divider.svg" width="80%" alt=""/></a>
 
-<img src="assets/about-title.svg" alt="About me"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/about-title.svg" alt="About me"/></a>
 
-<img src="assets/about-text.svg?v=3" width="100%" alt="Hey, I'm Zoro Noir! But that's not my real name. I don't like coding at all, and besides Telegram, I also have an account on Pornhub."/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/about-text.svg?v=3" width="100%" alt="Hey, I'm Zoro Noir! But that's not my real name. I don't like coding at all, and besides Telegram, I also have an account on Pornhub."/></a>
 
-<img src="assets/terminal.svg" alt="Terminal"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/terminal.svg" alt="Terminal"/></a>
 
-<img src="assets/divider.svg" width="80%" alt=""/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/divider.svg" width="80%" alt=""/></a>
 
-<img src="assets/things-title.svg" alt="Things I've built"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/things-title.svg" alt="Things I've built"/></a>
 
 <img src="assets/bots.svg" width="100%" alt="Telegram ID Bot, Auto Rename Bot, Image Upscaler Bot, Link Downloader Bot, Link Sharing Clone Bot, Save Restricted Content Bot, Lisa AI Model - Group Management Bot"/>
 
-<img src="assets/divider.svg" width="80%" alt=""/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/divider.svg" width="80%" alt=""/></a>
 
-<img src="assets/tools-title.svg" alt="Tools and technologies"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/tools-title.svg" alt="Tools and technologies"/></a>
 
+<a href="https://t.me/Zoro_Noir">
 <img src="https://cdn.simpleicons.org/github/white?viewbox=auto" height="42" alt="GitHub"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/python/4B8BBE?viewbox=auto" height="42" alt="Python"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/mongodb/47A248?viewbox=auto" height="42" alt="MongoDB"/>&nbsp;&nbsp;
@@ -29,39 +30,38 @@
 <img src="https://cdn.simpleicons.org/railway/white?viewbox=auto" height="42" alt="Railway"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/koyeb/white?viewbox=auto" height="42" alt="Koyeb"/>&nbsp;&nbsp;
 <img src="assets/vps.svg" height="42" alt="VPS"/>
+</a>
 
-<br/><br/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/tools.svg" width="100%" alt="Pyrogram, Pyrofork, Wzgram, Aiogram, PyroMulti, yt-dlp"/></a>
 
-<img src="assets/tools.svg" width="100%" alt="Pyrogram, Pyrofork, Wzgram, Aiogram, PyroMulti, yt-dlp"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/skill-bars.svg" width="100%" alt="Skill levels"/></a>
 
-<img src="assets/skill-bars.svg" width="100%" alt="Skill levels"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/divider.svg" width="80%" alt=""/></a>
 
-<img src="assets/divider.svg" width="80%" alt=""/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/stats-title.svg" alt="By the numbers"/></a>
 
-<img src="assets/stats-title.svg" alt="By the numbers"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/counters.svg" width="100%" alt="7 bots built, 11 tools used, 4 platforms, 1 database"/></a>
 
-<img src="assets/counters.svg" width="100%" alt="7 bots built, 11 tools used, 4 platforms, 1 database"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/divider.svg" width="80%" alt=""/></a>
 
-<img src="assets/divider.svg" width="80%" alt=""/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/coding-title.svg" alt="Coding vibes"/></a>
 
-<img src="assets/coding-title.svg" alt="Coding vibes"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/equalizer.svg" alt="Equalizer"/></a>
 
-<img src="assets/equalizer.svg" alt="Equalizer"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/divider.svg" width="80%" alt=""/></a>
 
-<img src="assets/divider.svg" width="80%" alt=""/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/snake-title.svg" alt="Contribution snake"/></a>
 
-<img src="assets/snake-title.svg" alt="Contribution snake"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/snake-game.svg?v=2" width="100%" alt="Snake game animation"/></a>
 
-<img src="assets/snake-game.svg?v=2" width="100%" alt="Snake game animation"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/divider.svg" width="80%" alt=""/></a>
 
-<img src="assets/divider.svg" width="80%" alt=""/>
-
-<img src="assets/connect-title.svg" alt="Connect with me"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/connect-title.svg" alt="Connect with me"/></a>
 
 <a href="https://t.me/Zoro_Noir"><img src="assets/btn-contact.svg?v=5" width="32%" alt="Main Developer"/></a>
 <a href="https://t.me/Bot_Arena_Official"><img src="assets/btn-channel.svg?v=5" width="32%" alt="Bot Arena Official"/></a>
 <a href="https://t.me/+CTenCa-pOFo3NzBl"><img src="assets/btn-group.svg?v=5" width="32%" alt="Support Group"/></a>
 
-<img src="assets/footer.svg?v=4" width="100%" alt="Thanks for visiting my profile"/>
+<a href="https://t.me/Zoro_Noir"><img src="assets/footer.svg?v=4" width="100%" alt="Thanks for visiting my profile"/></a>
 
 </div>
