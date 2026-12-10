@@ -56,9 +56,15 @@
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
-## ✦ GET IN TOUCH ✦
+<img src="assets/connect-title.svg" alt="Connect with me"/>
 
-<a href="https://t.me/Zoro_Noir"><img src="assets/contact.svg" alt="Telegram"/></a>
+<img src="https://cdn.simpleicons.org/telegram/26A5E4?viewbox=auto" height="64" alt="Telegram"/>
+
+<br/><br/>
+
+<a href="https://t.me/Zoro_Noir"><img src="assets/btn-contact.svg" width="32%" alt="Contact me on Telegram"/></a>
+<a href="https://t.me/Bot_Arena_Official"><img src="assets/btn-channel.svg" width="32%" alt="Bot Arena Official channel"/></a>
+<a href="https://t.me/+CTenCa-pOFo3NzBl"><img src="assets/btn-group.svg" width="32%" alt="Support group for bot issues"/></a>
 
 <br/><br/>
 
