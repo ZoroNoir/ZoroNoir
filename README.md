@@ -52,7 +52,7 @@
 
 <img src="assets/snake-title.svg" alt="Contribution snake"/>
 
-<img src="https://raw.githubusercontent.com/ZoroNoir/ZoroNoir/output/github-snake-dark.svg" width="100%" alt="Contribution snake"/>
+<img src="assets/snake-game.svg" width="100%" alt="Snake game animation"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
