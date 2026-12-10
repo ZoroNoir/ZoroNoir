@@ -8,7 +8,7 @@
 
 <img src="assets/about-title.svg" alt="About me"/>
 
-<img src="assets/about-text.svg?v=2" width="100%" alt="Hey, I'm Zoro Noir! But that's not my real name. I don't like coding at all, and besides Telegram, I also have an account on Pornhub."/>
+<img src="assets/about-text.svg?v=3" width="100%" alt="Hey, I'm Zoro Noir! But that's not my real name. I don't like coding at all, and besides Telegram, I also have an account on Pornhub."/>
 
 <img src="assets/terminal.svg" alt="Terminal"/>
 
@@ -62,6 +62,6 @@
 <a href="https://t.me/Bot_Arena_Official"><img src="assets/btn-channel.svg?v=5" width="32%" alt="Bot Arena Official"/></a>
 <a href="https://t.me/+CTenCa-pOFo3NzBl"><img src="assets/btn-group.svg?v=5" width="32%" alt="Support Group"/></a>
 
-<img src="assets/footer.svg?v=3" width="100%" alt="Thanks for visiting my profile"/>
+<img src="assets/footer.svg?v=4" width="100%" alt="Thanks for visiting my profile"/>
 
 </div>
