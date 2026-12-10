@@ -52,7 +52,7 @@
 
 <img src="assets/snake-title.svg" alt="Contribution snake"/>
 
-<img src="assets/snake-game.svg" width="100%" alt="Snake game animation"/>
+<img src="assets/snake-game.svg?v=2" width="100%" alt="Snake game animation"/>
 
 <img src="assets/divider.svg" width="80%" alt=""/>
 
